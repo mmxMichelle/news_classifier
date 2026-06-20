@@ -1,0 +1,13 @@
+TFIDF,Model,Accuracy
+baseline,Logistic,0.54790826432475
+baseline,RandomForest,0.37660788010404983
+baseline,NaiveBayes,0.36811206834832827
+baseline,LinearSVC,0.6102904326659189
+stopwords,Logistic,0.5458559053051094
+stopwords,RandomForest,0.37078490800181374
+stopwords,NaiveBayes,0.3974894398969048
+stopwords,LinearSVC,0.6044435959239195
+bigram,Logistic,0.5554494904899411
+bigram,RandomForest,0.34415197002601244
+bigram,NaiveBayes,0.475526811922774
+bigram,LinearSVC,0.6065198195833233

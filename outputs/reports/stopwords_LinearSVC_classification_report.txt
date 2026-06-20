@@ -1,0 +1,48 @@
+                precision    recall  f1-score   support
+
+          ARTS       0.33      0.21      0.26       302
+ARTS & CULTURE       0.32      0.17      0.22       268
+  BLACK VOICES       0.49      0.43      0.46       917
+      BUSINESS       0.50      0.46      0.48      1198
+       COLLEGE       0.48      0.41      0.44       229
+        COMEDY       0.55      0.43      0.48      1080
+         CRIME       0.54      0.56      0.55       712
+CULTURE & ARTS       0.53      0.27      0.36       215
+       DIVORCE       0.79      0.72      0.75       685
+     EDUCATION       0.49      0.37      0.42       203
+ ENTERTAINMENT       0.63      0.74      0.68      3473
+   ENVIRONMENT       0.47      0.29      0.36       289
+         FIFTY       0.51      0.24      0.32       280
+  FOOD & DRINK       0.61      0.70      0.65      1268
+     GOOD NEWS       0.36      0.21      0.27       280
+         GREEN       0.39      0.35      0.37       524
+HEALTHY LIVING       0.36      0.25      0.29      1339
+ HOME & LIVING       0.70      0.74      0.72       864
+        IMPACT       0.40      0.31      0.35       697
+ LATINO VOICES       0.60      0.34      0.44       226
+         MEDIA       0.57      0.45      0.50       589
+         MONEY       0.48      0.37      0.42       351
+     PARENTING       0.51      0.60      0.55      1758
+       PARENTS       0.37      0.26      0.31       791
+      POLITICS       0.71      0.83      0.77      7120
+  QUEER VOICES       0.74      0.69      0.71      1269
+      RELIGION       0.59      0.50      0.54       515
+       SCIENCE       0.55      0.50      0.52       441
+        SPORTS       0.67      0.74      0.71      1015
+         STYLE       0.45      0.26      0.33       451
+STYLE & BEAUTY       0.74      0.81      0.77      1962
+         TASTE       0.34      0.20      0.25       419
+          TECH       0.52      0.46      0.49       420
+ THE WORLDPOST       0.49      0.43      0.46       733
+        TRAVEL       0.69      0.78      0.73      1980
+     U.S. NEWS       0.35      0.12      0.17       275
+      WEDDINGS       0.78      0.78      0.78       731
+    WEIRD NEWS       0.40      0.29      0.33       555
+      WELLNESS       0.58      0.76      0.66      3589
+         WOMEN       0.40      0.30      0.34       714
+    WORLD NEWS       0.47      0.36      0.41       660
+     WORLDPOST       0.42      0.33      0.37       516
+
+      accuracy                           0.60     41903
+     macro avg       0.52      0.45      0.48     41903
+  weighted avg       0.59      0.60      0.59     41903
