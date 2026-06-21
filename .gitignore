@@ -1,14 +1,24 @@
-.venv/
+# Python
 __pycache__/
-.ipynb_checkpoints/
 *.pyc
+
+# Mac
 .DS_Store
 
-# Local data and generated model artifacts
+# Jupyter
+.ipynb_checkpoints/
+
+# Virtual environment
+.venv/
+venv/
+
+# Trained models
+*.pkl
+outputs/models/
+
+# Dataset
 data/raw/
 data/processed/
-outputs/models/
-outputs/.matplotlib/
 
-# Keep report CSVs and figures, but avoid large generated artifacts
-*.pkl
+# Matplotlib cache
+outputs/.matplotlib/
