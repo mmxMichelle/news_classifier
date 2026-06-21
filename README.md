@@ -2,6 +2,14 @@
 
 This project builds a machine learning pipeline to classify news articles into categories using TF-IDF text features and traditional supervised learning models. The dataset contains news headlines and short descriptions from multiple categories, and the goal is to compare different feature extraction strategies and classifiers.
 
+## Data Source
+
+The dataset used in this project is the Kaggle News Category Dataset by Rishabh Misra:
+
+https://www.kaggle.com/datasets/rmisra/news-category-dataset
+
+The file used locally is `data/raw/News_Category_Dataset_v3.json`. To reproduce the project, place the raw file in that location before running the pipeline.
+
 ## Project Overview
 
 The project includes:

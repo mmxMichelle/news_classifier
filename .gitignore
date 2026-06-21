@@ -17,7 +17,8 @@ venv/
 outputs/models/
 
 # Dataset
-data/raw/
+data/raw/*
+!data/raw/News_Category_Dataset_v3.json
 data/processed/
 
 # Matplotlib cache
